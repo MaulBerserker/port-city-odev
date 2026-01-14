@@ -1,0 +1,58 @@
+/* Genel Ayarlar */
+body { 
+    transition: background-color 0.5s, color 0.5s; 
+    font-family: sans-serif; 
+    margin: 0;
+    color: #333; /* Normal modda yazı rengi koyu gri/siyah */
+}
+
+.nav-link { 
+    text-decoration: none; 
+    padding: 10px; 
+    transition: color 0.3s; 
+}
+
+/* 3️⃣ Aktif Sayfa Sınıfı */
+.active { 
+    border-bottom: 3px solid orange !important; 
+    font-weight: bold; 
+}
+
+/* 4️⃣ Tema 2 (Koyu Tema) - Yazıların kaybolmaması için güncellendi */
+.dark-theme { 
+    background-color: #1a1a2e !important; /* Arka plan koyu lacivert */
+    color: #ecf0f1 !important;           /* Genel yazı rengi açık gri/beyaz */
+}
+
+/* Koyu temada tüm yazı elemanlarını beyaza zorla */
+.dark-theme h1, 
+.dark-theme h2, 
+.dark-theme h3, 
+.dark-theme p, 
+.dark-theme li, 
+.dark-theme td, 
+.dark-theme th {
+    color: #ffffff !important;
+}
+
+/* Koyu temada navigasyonun arka planı */
+.dark-theme nav, 
+.dark-theme div[style*="background-color: #003366"] {
+    background-color: #16213e !important;
+}
+
+/* 9️⃣ Görsel Büyütme Efekti */
+.zoom { 
+    transform: scale(1.2); 
+    transition: transform 0.3s; 
+    z-index: 100; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* 5️⃣ Bilgi Kutusu (Tooltip) */
+.info-box { 
+    font-size: 0.8em; 
+    color: #ff9f43; /* Koyu temada da görünsün diye turuncumsu yaptık */
+    display: none; 
+    margin-left: 10px; 
+}

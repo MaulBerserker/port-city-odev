@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>PortCity | Ana Sayfa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #f4f4f4; font-family: sans-serif;">
+
+    <div style="background-color: #003366; padding: 20px; text-align: center;">
+        <h1 style="color: white;">PortCity Marina</h1>
+        <nav>
+            <a href="index.html" class="nav-link" style="color: white; margin: 10px;">Ana Sayfa</a>
+            <a href="about.html" class="nav-link" style="color: white; margin: 10px;">Hakkımızda</a>
+            <a href="services.html" class="nav-link" style="color: white; margin: 10px;">Aktiviteler</a>
+            <a href="contact.html" class="nav-link" style="color: white; margin: 10px;">İletişim</a>
+            
+            <button id="themeBtn" style="margin-left: 20px; cursor: pointer; padding: 5px 10px;">🎨 Tema Değiştir</button>
+        </nav>
+    </div>
+
+    <div style="padding: 40px; text-align: center;">
+        <h2>Denizin ve Eğlencenin Yeni Merkezi</h2>
+        <p><b>PortCity</b>, şehrin gürültüsünden uzak, modern mimarisi ve <i>eşsiz manzarasıyla</i> sizleri bekliyor.</p>
+        
+        <h3>Kampanyalarımızı İnceleyin</h3>
+        
+        <div style="margin-bottom: 20px;">
+             <img src="images/yalikavak-marina.jpg" id="marinaImg" alt="Marina Görseli" style="border: 2px solid #333; border-radius: 10px; cursor: pointer; width: 400px;">
+        </div>
+        
+        <p><u>Görsele tıklayarak büyütebilirsiniz.</u></p>
+        <p><a href="services.html" style="color: #003366; font-weight: bold;">Aktiviteler sayfasına gitmek için buraya tıklayın.</a></p>
+
+        <hr style="width: 50%; margin: 30px auto;">
+
+        <div style="background: #fff; display: inline-block; padding: 20px; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+            <p>Bu marinayı beğendiniz mi?</p>
+            <button id="likeBtn" style="padding: 10px 20px; font-size: 18px; cursor: pointer; border-radius: 5px; background: #003366; color: white; border: none;">👍 Beğen</button>
+            <p style="font-size: 20px; margin-top: 10px;">Toplam Beğeni: <span id="likeCount" style="font-weight: bold; color: #d9534f;">0</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
